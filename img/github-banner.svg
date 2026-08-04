@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+    <defs>
+        <!-- Background Gradient -->
+        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#09090b" />
+            <stop offset="100%" stop-color="#1e1b4b" />
+        </linearGradient>
+
+        <!-- Top Border Gradient -->
+        <linearGradient id="borderGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#00f2fe" />
+            <stop offset="50%" stop-color="#8a2be2" />
+            <stop offset="100%" stop-color="#ff00ff" />
+        </linearGradient>
+
+        <!-- Grid Pattern -->
+        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8a2be2" stroke-opacity="0.15" stroke-width="1"/>
+        </pattern>
+    </defs>
+
+    <!-- Background Base -->
+    <rect width="1000" height="250" fill="url(#bgGradient)" rx="12" ry="12" />
+    
+    <!-- Grid Overlay -->
+    <rect width="1000" height="250" fill="url(#grid)" rx="12" ry="12" />
+
+    <!-- Top Glow Border -->
+    <rect x="0" y="0" width="1000" height="4" fill="url(#borderGradient)" rx="2" ry="2" />
+
+    <!-- Main Title -->
+    <g transform="translate(500, 125)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+        <text font-weight="800" font-size="56" fill="#ffffff" letter-spacing="1.5">
+            Bem-vindo ao meu <tspan fill="#8a2be2">Arsenal</tspan>
+        </text>
+        <text y="55" font-weight="400" font-size="22" fill="#a1a1aa" letter-spacing="3">
+            FULL STACK • MOBILE • AUTOMAÇÕES IA
+        </text>
+    </g>
+
+    <!-- Orbs / Details -->
+    <circle cx="150" cy="50" r="30" fill="#8a2be2" opacity="0.3" filter="blur(20px)" />
+    <circle cx="850" cy="200" r="40" fill="#00f2fe" opacity="0.2" filter="blur(25px)" />
+</svg>
